@@ -3,7 +3,7 @@
     height: calc(100vh - 60px);
     background-color: #1A253A;
     margin-top: 60px;
-    background-image: url(../img/image/tem.png );
+    background-image: url(../image/tem.png );
     background-size:   cover;
     background-repeat: no-repeat;
     background-position: bottom, center;
@@ -85,19 +85,19 @@
 }
 
 .index-category-box:nth-child(2) {
-  background-image: url(../img/image/web.png);
+  background-image: url( ../image/web.png);
 }
 
 .index-category-box:nth-child(3) {
-  background-image: url(../img/image/movie.png);
+  background-image: url(../image/movie.png);
 }
 
 .index-category-box:nth-child(4) {
-  background-image: url(../img/image/film.png);
+  background-image: url(../image/film.png);
 }
 
 .index-category-box:nth-child(5) {
-  background-image: url(../img/image/shop.png);
+  background-image: url(../image/shop.png);
 }
 
 .dark-overlay {

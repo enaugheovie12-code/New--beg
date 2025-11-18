@@ -131,7 +131,7 @@ p {
 .header-main-sm-fb {
     width: 20px;
     height: 20px;
-    background-image: url(../img/image/fb.png.png);
+    background-image:  url('../image/fb.png.png');
     background-repeat: no-repeat;
     background-size: cover;
      
@@ -140,9 +140,9 @@ p {
 .header-main-sm-in {
     width: 20px;
     height: 20px;
-    background-image: url(../img/insta.png);
+    background-image:  url('../img/insta.png');
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: cover;    
 }
 
 
@@ -206,7 +206,7 @@ p {
 
 .footer-sitemap ul:nth-child(1) {
     border-left: 4px solid var(--site-color-01);
-    padding left: 20px;
+    padding-left: 20px;
 }
 
 .footer-sitemap ul:nth-child(1), 
@@ -244,7 +244,7 @@ p {
         margin-left: 10px;
         width: 50px;
         height: 50px;
-        background-image: url(../img/image/burger\ menu.png), url(../img/image/closing\ icon.png);
+        background-image: url(../image/burger\ menu.png), url(../image/closing\ icon.png);
         background-size: cover;
         background-repeat: no-repeat;
         background-position: center, center left 50px;
@@ -317,7 +317,7 @@ p {
 
 .footer-sitemap ul:nth-child(1) {
     border-left: none ;
-    padding left: 0;
+    padding-left: 0;
 }
 
 .footer-sitemap ul:nth-child(1), 
